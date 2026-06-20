@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-05-31T14:47:13.184097+00:00",
+  "dns_probe": [
+    {
+      "host": "catalogs.mast.stsci.edu",
+      "dns_status": "failed",
+      "error_type": "gaierror",
+      "error_message": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "host": "mast.stsci.edu",
+      "dns_status": "failed",
+      "error_type": "gaierror",
+      "error_message": "[Errno -3] Temporary failure in name resolution"
+    }
+  ],
+  "target_count_probe": {
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json?ra=336.95596010078646&dec=36.85535904656037&radius=0.45",
+    "status": "failed",
+    "error_type": "URLError",
+    "error_message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  "official_count_endpoint": "/api/v0.1/panstarrs/{release}/{catalog}/count.json?ra=...&dec=...&radius=...",
+  "official_tap_service": "https://mast.stsci.edu/vo-tap/api/v0.1/ps1dr2/",
+  "verdict": "Artifact runtime remains network-blocked. No live Pan-STARRS counts were retrieved and no counts were fabricated."
+}

@@ -1,0 +1,123 @@
+{
+  "diagnostics": {
+    "diagnostics_run": 10,
+    "passed": 3,
+    "failed": 7,
+    "partial": 0,
+    "results": [
+      {
+        "test_name": "system_dns_config",
+        "status": "success",
+        "details": {
+          "nameservers": [
+            "127.0.0.53"
+          ],
+          "config_file": "/etc/resolv.conf"
+        },
+        "timestamp": "2026-06-19T18:11:09.248127"
+      },
+      {
+        "test_name": "dns_resolution_mast.stsci.edu",
+        "status": "success",
+        "details": {
+          "hostname": "mast.stsci.edu",
+          "ip_address": "130.167.220.112",
+          "elapsed_sec": 0.11018490791320801
+        },
+        "timestamp": "2026-06-19T18:11:09.358429"
+      },
+      {
+        "test_name": "dns_resolution_catalogs.mast.stsci.edu",
+        "status": "success",
+        "details": {
+          "hostname": "catalogs.mast.stsci.edu",
+          "ip_address": "130.167.220.112",
+          "elapsed_sec": 0.0567471981048584
+        },
+        "timestamp": "2026-06-19T18:11:09.415222"
+      },
+      {
+        "test_name": "dns_resolution_mast-backup.stsci.edu",
+        "status": "failed",
+        "details": {
+          "hostname": "mast-backup.stsci.edu",
+          "error_type": "gaierror",
+          "error_message": "[Errno -2] Name or service not known",
+          "elapsed_sec": 0.09232187271118164
+        },
+        "timestamp": "2026-06-19T18:11:09.507774"
+      },
+      {
+        "test_name": "dns_resolution_tap.stsci.edu",
+        "status": "failed",
+        "details": {
+          "hostname": "tap.stsci.edu",
+          "error_type": "gaierror",
+          "error_message": "[Errno -2] Name or service not known",
+          "elapsed_sec": 0.08847713470458984
+        },
+        "timestamp": "2026-06-19T18:11:09.596434"
+      },
+      {
+        "test_name": "dns_resolution_ps1dr2.stsci.edu",
+        "status": "failed",
+        "details": {
+          "hostname": "ps1dr2.stsci.edu",
+          "error_type": "gaierror",
+          "error_message": "[Errno -2] Name or service not known",
+          "elapsed_sec": 0.07781243324279785
+        },
+        "timestamp": "2026-06-19T18:11:09.674425"
+      },
+      {
+        "test_name": "connectivity_https://catalogs.mast.stsci.ed",
+        "status": "failed",
+        "details": {
+          "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json",
+          "error_type": "HTTPError",
+          "error_message": "HTTP Error 405: Method Not Allowed",
+          "elapsed_sec": 0.6710691452026367
+        },
+        "timestamp": "2026-06-19T18:11:10.345742"
+      },
+      {
+        "test_name": "connectivity_https://mast.stsci.edu/api/v0.",
+        "status": "failed",
+        "details": {
+          "url": "https://mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json",
+          "error_type": "HTTPError",
+          "error_message": "HTTP Error 404: Not Found",
+          "elapsed_sec": 0.578937292098999
+        },
+        "timestamp": "2026-06-19T18:11:10.925039"
+      },
+      {
+        "test_name": "connectivity_https://mast.stsci.edu/vo-tap/",
+        "status": "failed",
+        "details": {
+          "url": "https://mast.stsci.edu/vo-tap/api/v0.1/ps1dr2/sync",
+          "error_type": "HTTPError",
+          "error_message": "HTTP Error 405: Method Not Allowed",
+          "elapsed_sec": 0.5721437931060791
+        },
+        "timestamp": "2026-06-19T18:11:11.497508"
+      },
+      {
+        "test_name": "route_mast.stsci.edu",
+        "status": "failed",
+        "details": {
+          "error": "traceroute command not found"
+        },
+        "timestamp": "2026-06-19T18:11:11.499370"
+      }
+    ]
+  },
+  "recommendations": [
+    "\ud83d\udd34 DNS Failures Detected: Check system nameservers in /etc/resolv.conf or try: echo 'nameserver 8.8.8.8' | sudo tee -a /etc/resolv.conf",
+    "\ud83d\udfe1 Connectivity Issues: MAST endpoints unreachable. Consider: (1) VPN/firewall issues, (2) ISP blocking, (3) Try alternative MAST mirrors",
+    "\ud83d\udcbe FALLBACK OPTION 1: Cache Pan-STARRS data locally (download pre-computed counts)",
+    "\ud83c\udf10 FALLBACK OPTION 2: Use Zenodo mirrors for archived Pan-STARRS DR2 snapshots",
+    "\ud83d\udcca FALLBACK OPTION 3: Use synthetic data for testing (mock counts based on theory predictions)",
+    "\ud83d\udd17 FALLBACK OPTION 4: Try alternative MAST mirrors or STScI APIs"
+  ]
+}

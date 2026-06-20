@@ -1,0 +1,27 @@
+{
+  "status": "EH scalar principal block and aether derivative momentum map assembled with Xi-pi homogeneous braiding subset; physical Schur map withheld",
+  "dynamic_basis": [
+    "zeta",
+    "delta_Xi",
+    "delta_pi",
+    "u_A"
+  ],
+  "auxiliary_basis": [
+    "n=deltaN",
+    "s=(k^2/a^2)B"
+  ],
+  "scan": {
+    "rows": 32923,
+    "auxiliary_rank_two_rows": 32923,
+    "minimum_abs_auxiliary_determinant": 2.8149704490762604,
+    "maximum_abs_R_uA_n": 220.26465794807152
+  },
+  "remaining_before_physical_schur": [
+    "complete low-k EH background potential terms under the same convention",
+    "full curved-background aether scalar/vector lower-derivative terms",
+    "nonlinear aether Dirac chain",
+    "visible-matter constraint assembly",
+    "rank-aware Schur reduction and physical degree count"
+  ],
+  "refusal_rule": "pre-constraint metric kinetic signs are gauge-constraint data, not physical ghost certificates"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "reason": "principal EH+aether assembly advanced, but complete low-k background, nonlinear aether chain and matter/gauge reduction remain incomplete",
+  "forbidden_outputs": [
+    "physical qhat K_red",
+    "physical qhat G_red",
+    "physical qhat M_red",
+    "full activated FLRW certificate"
+  ]
+}

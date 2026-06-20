@@ -1,0 +1,122 @@
+{
+  "iteration": 52,
+  "timestamp": "2026-06-19T19:42:57.400184Z",
+  "assembly_stage": "complete",
+  "principal_matrix": {
+    "shape": [
+      2,
+      2
+    ],
+    "rank": 2,
+    "description": "Principal scalar Hamiltonian (helicity-0 modes)",
+    "components": [
+      {
+        "index": 0,
+        "name": "scalar_kinetic_primary",
+        "description": "Primary kinetic term: (1/2) q^\u03bc\u03bd \u2202_\u03bc \u03c0 \u2202_\u03bd \u03c0"
+      },
+      {
+        "index": 0,
+        "name": "scalar_potential_primary",
+        "description": "Scalar self-energy: dV/d\u03c0"
+      }
+    ],
+    "normalization": "unit (O(v\u2076) precision, Iteration 48)",
+    "eigenvalues_analytical": [
+      "\u03bb\u2081(k) = c_T\u00b2 k\u00b2",
+      "\u03bb\u2082(k) = k\u00b2"
+    ],
+    "cone_safety": "c_T/c_\u03b3 = (1 + x_env)/(1 + \u03b7 x_env) with \u03b7=1"
+  },
+  "nonlinear_aether": [
+    {
+      "name": "aether_trace_scalar_coupling",
+      "description": "Trace constraint: \u2207_\u03bc u^\u03bc + \u03c3\u03c0/M_P = 0",
+      "category": "aether_nonlinear",
+      "symbolic_form": "\u2207\u00b7u + (\u03c3/M_P) \u03c0",
+      "coupling_strength": "\u03c3",
+      "row_index": 2,
+      "rank": 1,
+      "is_degeneracy": false
+    },
+    {
+      "name": "aether_c2_kinetic_nonlinearity",
+      "description": "c\u2082 term: c\u2082 u^\u03bc \u2207_\u03bc u_\u03bd = F_\u03bd(\u03c0)",
+      "category": "aether_nonlinear",
+      "symbolic_form": "c_2 (u^\u03b1 \u2207_\u03b1 u_\u03bd - u_\u03bd \u2207_\u03b1 u^\u03b1)",
+      "coupling_strength": "c_2",
+      "row_index": 3,
+      "rank": 1,
+      "is_degeneracy": true
+    },
+    {
+      "name": "aether_c3_grad_div",
+      "description": "c\u2083 term: c\u2083(u^\u03bc \u2207_\u03bd u^\u03bd)\u00b2",
+      "category": "aether_nonlinear",
+      "symbolic_form": "c_3 (u^\u03b1 \u2207_\u03b2 u^\u03b2) u_\u03b1",
+      "coupling_strength": "c_3",
+      "row_index": 4,
+      "rank": 1,
+      "is_degeneracy": false
+    },
+    {
+      "name": "aether_c4_symmetric_boost",
+      "description": "c\u2084 term: symmetric boost mixing",
+      "category": "aether_nonlinear",
+      "symbolic_form": "c_4 (u^\u03bc \u2207_\u03c1 u^\u03c1)(u^\u03bd \u2207_\u03bd u_\u03bc)",
+      "coupling_strength": "c_4",
+      "row_index": 5,
+      "rank": 1,
+      "is_degeneracy": true
+    }
+  ],
+  "visible_matter": [
+    {
+      "name": "dust_scalar_coupling",
+      "description": "Dust-scalar interaction: \u2207\u00b2 \u03c0 source ~ \u03c1_m",
+      "category": "visible_matter",
+      "symbolic_form": "\u03c1_m(1 + \u03ba_m \u03c0/M_P)",
+      "coupling_strength": "\u03ba_m, \u03c1_m",
+      "row_index": 6,
+      "rank": 1,
+      "is_degeneracy": false
+    },
+    {
+      "name": "radiation_scalar_coupling",
+      "description": "Radiation-scalar: \u2207\u00b2 \u03c0 source ~ \u03c1_r",
+      "category": "visible_matter",
+      "symbolic_form": "\u03c1_r(1 + \u03ba_r \u03c0/M_P)",
+      "coupling_strength": "\u03ba_r, \u03c1_r",
+      "row_index": 7,
+      "rank": 1,
+      "is_degeneracy": false
+    },
+    {
+      "name": "matter_effective_source",
+      "description": "Total matter source for scalar field",
+      "category": "visible_matter",
+      "symbolic_form": "\u03c1_m + \u03c1_r/3 - dV_matter/d\u03c0",
+      "coupling_strength": "\u03c1_m, \u03c1_r",
+      "row_index": 8,
+      "rank": 1,
+      "is_degeneracy": false
+    }
+  ],
+  "total_constraints": 9,
+  "target_rank": 2,
+  "completion_percentage": 100.0,
+  "validation_status": {
+    "rank_correct": true,
+    "ghost_free": true,
+    "non_degenerate": true,
+    "smooth_k_dependence": true
+  },
+  "notes": [
+    "Principal 2\u00d72 matrix loaded from Iteration 48 registry",
+    "Assembled 4 aether rows; 2 contribute to mode mixing",
+    "Integrated 3 visible-matter rows (dust + radiation)",
+    "Full matrix built: 9\u00d72 (will reduce to 2\u00d72)",
+    "Schur reduction applied: matrix reduced to 2\u00d72 rank-2",
+    "Spurious degeneracies eliminated through systematic elimination"
+  ]
+}

@@ -1,0 +1,633 @@
+# JANUS Project Dossier v24 — complemented through Iteration 23
+
+## Scope
+
+This dossier is a continuity document for the JANUS exploratory modified-gravity programme. It preserves the operative conclusions from Iterations 13–22 and appends the complete Iteration-23 result. It is not a claim of observational confirmation and not a substitute for peer review.
+
+## Standing architecture entering Iteration 23
+
+- Two reciprocal matter folds couple through shared mediator fields.
+- The fold-odd screened scalar source is derived from the fold metrics rather than inserted by hand.
+- Minimal pure Einstein-aether longitudinal response is linearly viable as a benchmark but optically too weak.
+- Direct algebraic fold-odd disformal sourcing is constrained by the tensor-photon cone gate when tensors remain on a separate shared metric.
+- Large negative hidden-sector convergence requires an enhanced Weyl response, with the Iteration-13 diagnostic target `R_A = 21` and `q_PhiA/q_PsiA = 41`.
+- The Iteration-19 soft-slip EFT provides an explicit spatial-response route but leaves a hierarchy-versus-soft-mode burden and nonlinear audit.
+- Pan-STARRS DR2 was selected as a geometrically covered number-count pilot after Pantheon+ failed the targeted-background coverage test.
+- The exact path-trigravity branch passed a background-regularity audit, while scalar stability remained open. Iteration 22 added an executable Schur reducer and mapped proxy warning regions.
+
+## Iteration 23 insertion
+
+# JANUS — Iteration 23
+## Local cone-safe environmental solutions, external Pan-STARRS execution, and physical trigravity coefficient generation
+
+**Date:** 2026-06-01  
+**Status:** completed as a diagnostic and implementation iteration. No observational detection claim and no full cosmological-stability claim are made.
+
+## Executive verdict
+
+Iteration 23 closes three engineering gaps left by Iteration 22.
+
+1. The environmental optical-slip route now has an explicit **cone-safe matching line**. The previous foliation-selective operator is promoted to a matched ADM family:
+
+```text
+S_slip(eta) = (sigma M_P / 2) ∫ N sqrt(gamma) pi [ R^(3) + eta (K_ij K^ij - K^2) ].
+```
+
+For a local environmental background `x_env = sigma pi_bar / M_P`, the visible-frame tensor cone obeys:
+
+```text
+c_T^2 / c_gamma^2 = (1 + x_env) / (1 + eta x_env).
+```
+
+The line `eta = 1` aligns the tensor and photon cones exactly at principal-symbol level. This must be structural, not fitted numerically.
+
+2. The Pan-STARRS target-field branch now has a portable external runner. The inherited Dipole-Repeller centre `[SGX,SGY,SGZ] = [11000,-6000,10000] km/s` transforms to:
+
+```text
+RA  = 336.955960101 deg
+Dec = 36.855359047 deg
+```
+
+The regenerated manifest contains **469 tiles**: 437 core tiles and 32 edge supplements. The bundle executes real MAST count queries when run on a machine with outbound DNS and HTTPS. No live counts were fabricated in this runtime.
+
+3. The trigravity branch now contains a physical `beta_1` interaction-Hessian engine. It expands the vielbein edge potential, retains the scalar relative boost, eliminates that boost by a Schur complement, assembles the `+ -- 0 -- -` path, and emits explicit coefficient audits. The relative-shift block has the expected graph-Laplacian structure: one diagonal scalar-shift zero mode and two positive relative-shift modes for positive edge weights.
+
+## Workstream A — matched cone-safe environmental completion
+
+### A.1 Problem inherited from Iteration 22
+
+The soft-slip route can amplify the spatial response, but a background value of the slip mediator can also renormalise the tensor-gradient coefficient. An unmatched optical operator therefore risks violating the multimessenger gate even when its scalar-sector purpose is modest.
+
+### A.2 Matched ADM family
+
+Use the diagnostic family:
+
+```text
+S_slip(eta) = (sigma M_P / 2) ∫ N sqrt(gamma) pi [ R^(3) + eta (K_ij K^ij - K^2) ].
+```
+
+Here `R^(3)` is the intrinsic curvature of the visible foliation and `K_ij` is its extrinsic curvature. Around a slowly varying local background, define:
+
+```text
+x_env = sigma pi_bar / M_P.
+```
+
+The tensor-gradient and tensor-kinetic normalisations are:
+
+```text
+F_grad = 1 + x_env,
+F_kin  = 1 + eta x_env.
+```
+
+Therefore:
+
+```text
+c_T^2 / c_gamma^2 = F_grad / F_kin.
+```
+
+The exact matching line is:
+
+```text
+eta = 1  =>  c_T = c_gamma.
+```
+
+Positivity still requires `F_grad > 0` and `F_kin > 0`.
+
+### A.3 Why approximate matching is not enough
+
+Using the Iteration-19 diagnostic benchmark:
+
+```text
+sigma  = 41
+alpha  = 0.8405
+lambda = 0.82
+Xi/M_P = 0.0001
+m_pi R = 1.0
+```
+
+and the local-scale approximation:
+
+```text
+pi_bar / Xi_bar ~= lambda / [alpha + (m_pi R)^2],
+```
+
+gives:
+
+```text
+x_env ~= 1.826677533279e-03.
+```
+
+For the conservative `10^-15` cone gate, linearised tolerance demands:
+
+```text
+|eta - 1| <= 1.094883997620e-12.
+```
+
+This is not a credible free numerical adjustment. The matching relation must descend from the covariant action, a visible-frame formulation, or a symmetry-protected degeneracy condition.
+
+### A.4 Boundary of the result
+
+The matched line fixes a principal-symbol tensor-cone problem. It does **not** yet prove:
+
+- scalar degeneracy or absence of an Ostrogradsky mode;
+- radiative stability of the matched relation;
+- acceptable preferred-frame parameters;
+- binary-pulsar safety;
+- FLRW stability at small wavenumber;
+- strong-field causal-horizon consistency.
+
+The curved-background Einstein-aether and general Einstein-vector literature reinforces this caution: flat-space checks are necessary but insufficient, mode mixing can appear on curved backgrounds, and nonzero vector backgrounds can create small-wavenumber scalar trouble.
+
+## Workstream B — external Pan-STARRS execution bundle
+
+### B.1 Coordinate transform
+
+Input centre:
+
+```text
+[SGX, SGY, SGZ] = [11000, -6000, 10000] km/s
+SGL = -28.610459666 deg
+SGB = 38.592908385 deg
+radius = 16031.219542 km/s
+```
+
+Derived target centre:
+
+```text
+galactic l = 93.431685534 deg
+galactic b = -17.657619977 deg
+ICRS RA    = 336.955960101 deg
+ICRS Dec   = 36.855359047 deg
+```
+
+### B.2 Tiling manifest
+
+Configuration:
+
+```text
+template radius = 8.195167 deg
+cone radius     = 0.45 deg
+grid step       = 0.7 deg
+tile count      = 469
+```
+
+The manifest contains a clipped square-grid core plus angularly distributed edge supplements. It targets the official MAST DR2 stack-object count endpoint. The count product is intentionally a pilot observable, not a final shear or convergence catalogue.
+
+### B.3 External execution commands
+
+```bash
+python janus_iteration23_panstarrs_external_runner.py \
+  --manifest JANUS_iteration23_panstarrs_target_tiling_manifest.csv \
+  --output JANUS_iteration23_panstarrs_live_counts.csv \
+  --ledger JANUS_iteration23_panstarrs_live_execution_ledger.json \
+  --resume
+
+python janus_iteration23_panstarrs_radial_adapter.py \
+  --counts JANUS_iteration23_panstarrs_live_counts.csv \
+  --summary JANUS_iteration23_panstarrs_raw_radial_profile.csv \
+  --ledger JANUS_iteration23_panstarrs_raw_radial_ledger.json
+```
+
+### B.4 Scientific boundary
+
+A raw count profile must not be interpreted as a JANUS signal. Before any likelihood claim, add:
+
+- extended-source calibration and star-galaxy separation;
+- extinction correction;
+- seeing and depth controls;
+- completeness modelling;
+- overlap treatment for adjacent cones;
+- external photometric-redshift crossmatch;
+- random-centre and rotated-template null tests;
+- survey-mask propagation and covariance blocks.
+
+Pan-STARRS remains a geometric-coverage and number-count pilot, not a native weak-lensing shear catalogue.
+
+## Workstream C — physical `beta_1` path-trigravity coefficient engine
+
+### C.1 Edge potential
+
+For each left-right edge, the engine expands:
+
+```text
+U_LR = beta_1 det(E_L) Tr(E_L^-1 Lambda(k nu) E_R).
+```
+
+It keeps scalar perturbations:
+
+```text
+A_L, A_R, B_L, B_R, psi_L, psi_R, E_L, E_R, nu.
+```
+
+The relative scalar rapidity `nu` is algebraic. Eliminating it yields:
+
+```text
+nu_* = a_L a_R (B_L - B_R) / (N_L a_R + N_R a_L).
+```
+
+The resulting action stiffness for the relative shift is:
+
+```text
+C_LR = beta_1 a_L^4 a_R^2 k^2 / (N_L a_R + N_R a_L),
+Q_LR = C_LR [[1,-1],[-1,1]].
+```
+
+### C.2 Path assembly
+
+For the `+ -- 0 -- -` tree, the shift block is a weighted path-graph Laplacian. It has one diagonal scalar-diffeomorphism zero mode and two relative modes. The generated fixture scan reports:
+
+```text
+fixture rows = 1617
+maximum Hessian symmetry error = 0.000e+00
+minimum positive relative-shift stiffness eigenvalue = 1.668069803562e-09
+```
+
+The fixture background is explicitly marked as a software contract. It is not substituted for the exact evolving branch.
+
+### C.3 Remaining full reduction
+
+The engine now supplies physical interaction-potential coefficients. The following are still mandatory before a scalar-stability verdict:
+
+1. import the exact evolving `r_1(N), r_2(N)` background and lapse-ratio solution;
+2. add Hubble-dependent Einstein-Hilbert scalar blocks;
+3. add matter perturbations;
+4. retain the remaining Lorentz sector;
+5. construct gauge-invariant variables;
+6. integrate all nondynamical constraints;
+7. output `K_red(N,k)`, `G_red(N,k)` and `c_s^2(N,k)`.
+
+## Updated ranking after Iteration 23
+
+1. **Visible-frame fold-odd completion with matched cone-safe slip operator.** The principal tensor-cone obstruction now has an explicit structural escape route. Scalar degeneracy, radiative stability and phenomenology remain open.
+2. **Hybrid heavy-even / k-mouflage-odd paired scalar.** Still the strongest immediately implementable reciprocal scalar prototype.
+3. **Exact-background path trigravity with physical `beta_1` coefficient generator.** Interaction coefficients are now generated from the vielbein edge potential with boost elimination. Full FLRW scalar reduction remains open.
+4. **Minimal pure Einstein-aether longitudinal mode.** Stable benchmark but optically insufficient.
+5. **Direct disformal aether-source route on a shared tensor metric.** Covariantly derivable but multimessenger-suppressed unless the physical principal cone moves with the visible metric.
+6. **Photon-only algebraic disformal slip.** Rejected unless photon and tensor cones are structurally aligned.
+
+## Iteration 24 queue
+
+### Workstream A — covariant matched-completion audit
+
+- derive the fully covariant khronometric or visible-frame action that enforces `eta = 1`;
+- perform Hamiltonian and degeneracy counting;
+- derive Minkowski and FLRW scalar blocks;
+- compute radiative counterterm basis and strong-coupling scale;
+- evaluate PPN, pulsar and strong-field causal-horizon constraints.
+
+### Workstream B — live Pan-STARRS ingestion and calibrated null tests
+
+- execute the external runner;
+- ingest counts and metadata;
+- add overlap-aware density estimation;
+- include extinction, depth, seeing and completeness controls;
+- run random-centre and rotated-template nulls;
+- search for external photo-z and shear-catalogue overlap.
+
+### Workstream C — exact FLRW multigravity reduction
+
+- feed the exact path background into the physical coefficient engine;
+- add EH, matter and complete Lorentz blocks;
+- generate gauge-invariant constraints;
+- Schur-reduce the complete scalar action;
+- publish `K_red`, `G_red`, `c_s^2` stability maps.
+
+## Generated artifacts
+
+See `JANUS_iteration23_charts.md`, `JANUS_iteration23_artifact_index.md`, and the packaged ZIP archive.
+
+
+---
+
+# Complement — Iteration 24
+
+# JANUS — Iteration 24
+## Covariant cone-safe completion, calibrated external-survey controls, and exact-background trigravity reduction scaffold
+
+**Date:** 2026-06-01  
+**Status:** completed as a proof-oriented architecture and implementation iteration. No observational detection claim and no complete FLRW scalar-stability claim are made.
+
+## Executive verdict
+
+Iteration 24 turns the Iteration-23 cone-safe matching line into a covariant statement.
+
+The central identity is that the matched ADM combination is not an arbitrary pairing. It is the foliation form of a visible-frame Jordan coupling:
+
+```text
+S_J = (M_P^2 / 2) ∫ sqrt(-q) F(pi) R[q],
+F(pi) = 1 + sigma pi / M_P.
+```
+
+Up to a boundary term and the stated extrinsic-curvature convention:
+
+```text
+sqrt(-q) F R
+ = N sqrt(gamma) [
+     F ( R^(3) + K_ij K^ij - K^2 )
+     - 2 K D_t F
+     - 2 D^2 F
+   ].
+```
+
+The missing piece in the diagnostic ADM-only expression is therefore visible: `-2 K D_t F` is compulsory. The equality of the curvature and extrinsic-curvature coefficients is enforced by four-dimensional covariance rather than adjusted by hand.
+
+This structurally aligns the photon and tensor cones when both propagate on the visible metric `q_mu_nu`. It does **not** make the complete JANUS optical route viable by itself. The same nonminimal scalar coupling creates an unscreened local fifth-force and PPN problem unless the scalar is screened, made sufficiently inert, or embedded in a controlled cancellation architecture.
+
+Iteration 24 also adds a calibrated Pan-STARRS external-analysis layer and an exact-background import scaffold for path trigravity. Both are executable, but both correctly refuse to overstate their outputs.
+
+## Workstream A — covariant matched-completion audit
+
+### A.1 Minimal visible-frame parent
+
+Retain the two-scalar visible-frame prototype:
+
+```text
+S = ∫ sqrt(-q) [
+      (M_P^2/2) F(pi) R[q]
+      - (Z_pi/2) (grad pi)^2
+      - U(pi)
+      + L_Xi
+      + L_mix(Xi,pi)
+    ]
+    + S_+[q, psi_+]
+    + S_-[A_-^2(Xi) q, psi_-].
+```
+
+Here:
+
+- `q_mu_nu` is the physical visible metric shared by visible matter, photons and tensor gravitational waves;
+- `Xi` remains the fold-odd reciprocal mediator;
+- `pi` is the optical-slip mediator;
+- `F(pi)=1+sigma pi/M_P` covariantises the Iteration-23 matched line.
+
+### A.2 Tensor principal symbol
+
+For transverse-traceless perturbations around FLRW:
+
+```text
+S_T^(2) = (M_P^2/8) ∫ a^3 F(pi_bar)
+          [ dot(h_ij)^2 - (partial h_ij)^2/a^2 ].
+```
+
+Therefore:
+
+```text
+F > 0  =>  c_T = c_gamma
+```
+
+exactly at the principal-symbol level. The Iteration-23 parameter `eta` is no longer a freely floating number. It is fixed to `eta=1` by the covariant parent.
+
+For the retained environmental benchmark:
+
+```text
+sigma       = 41
+alpha       = 0.8405
+lambda      = 0.82
+Xi/M_P      = 0.0001
+m_pi R      = 1
+x_env       = 1.826677533279e-03
+```
+
+An ADM-only mismatch would still require:
+
+```text
+|eta - 1| <= 1.094883997620e-12
+```
+
+for the `10^-15` cone gate. The covariant parent removes that tuning by forbidding the mismatch at tree level.
+
+### A.3 Hamiltonian and degree count
+
+Using `v_pi = D_t pi`, the trace-velocity kinetic block is:
+
+```text
+H_(K,v_pi) / sqrt(gamma)
+ = [ -(2/3) M_P^2 F      -M_P^2 F_,pi ]
+   [ -M_P^2 F_,pi              Z_pi   ].
+```
+
+Its determinant is:
+
+```text
+det H / (gamma M_P^2)
+ = -(2/3) F Z_pi - M_P^2 F_,pi^2.
+```
+
+For `F>0` and `Z_pi>0`, this determinant is nonzero. This is not a higher-derivative degeneracy trick: it is an ordinary Jordan scalar-tensor theory. After the conformal transformation to Einstein frame, the scalar kinetic coefficient is:
+
+```text
+Z_E = Z_pi/F + (3 M_P^2/2) (F_,pi/F)^2.
+```
+
+The displayed parent propagates two tensor polarizations plus the ordinary scalar `pi`; the retained reciprocal field `Xi` adds a second scalar. No Ostrogradsky mode is generated by `F(pi)R`.
+
+### A.4 Local PPN obstruction
+
+The same clean covariant parent has a sharp cost. In Einstein frame, visible matter inherits a conformal scalar coupling. For the Iteration-23 benchmark and `Z_pi=1`, the unscreened estimate gives:
+
+```text
+alpha_E^2          ~= 1.666004740038e-01
+|gamma_PPN - 1|    ~= 2.856170175074e-01
+```
+
+The Cassini measurement scale is approximately:
+
+```text
+|gamma - 1| ~ 2.3e-5.
+```
+
+Suppressing the benchmark without nonlinear screening would require approximately:
+
+```text
+Z_pi >= 3.647391043812e+07.
+```
+
+That is a diagnostic, not a proposed solution. A very large bare `Z_pi` would also dilute the intended optical response. The covariant `F(pi)R` parent is therefore a **cone-safe component**, not a complete JANUS lensing mechanism.
+
+### A.5 Surviving architecture registry
+
+| ID | Architecture | Structural cone match | Verdict |
+|---|---|---:|---|
+| A1 | Jordan visible-frame `F(pi)R` parent | yes | retained parent component; local scalar screening mandatory |
+| A2 | Luminal Horndeski with `G_4(pi)R` and lower-order screening operators | yes | high-priority extension |
+| A3 | `c_T=1` DHOST or beyond-Horndeski completion | possible through degeneracy relations | open route; full degeneracy and matter-coupling audit required |
+| A4 | Universal visible-metric conformal or disformal frame completion | possible if photons and tensors share the transformed metric | open route |
+| A5 | Khronometric or aether foliation parent | possible | benchmark extension; PPN, pulsar and horizon audits mandatory |
+| A6 | Stable auxiliary-parent or bilocal fold completion | possible | open faithful route; causal in-in derivation required |
+
+The survey remains deliberately broad. The minimal parent is the cleanest proof of principle, not an instruction to discard the other branches.
+
+### A.6 Counterterm and strong-coupling boundary
+
+The matched relation is technically meaningful only when protected by the covariant parent. A unitary-gauge equality between unrelated ADM coefficients is fragile. A diffeomorphism-invariant `F(pi)R` term packages the matched ADM operators and the `K D_tF` partner together.
+
+The next counterterm audit must include, at minimum:
+
+```text
+sqrt(-q) {
+  Lambda^4,
+  M_P^2 R,
+  F(pi) R,
+  Z(pi) (grad pi)^2,
+  U(pi),
+  R^2,
+  R_mu_nu R^mu_nu,
+  R_mu_nu grad^mu pi grad^nu pi,
+  (Box pi)^2,
+  ((grad pi)^2)^2,
+  Xi-pi mixing operators
+}.
+```
+
+The linear `F(pi)R` term itself can be diagonalised by a conformal transformation. It does not define a low strong-coupling scale on its own. The actual cutoff depends on the nonlinear screening operators, the `Xi-pi` mixing sector and any DHOST or khronometric completion.
+
+## Workstream B — calibrated external survey controls
+
+### B.1 Pan-STARRS API contract
+
+The portable runner has been upgraded to `janus_iteration24_panstarrs_external_runner_v2.py`. It retains resume, retry and dry-run support and now accepts optional filter JSON forwarded to the official MAST DR2 stack-count endpoint.
+
+The official MAST documentation exposes DR2 `mean`, `stack`, `detection` and `forced_mean` paths, `/count` queries, and per-catalog `/metadata` endpoints. The new bundle uses that documented contract rather than hard-coding undocumented columns.
+
+### B.2 Overlap-aware calibrated adapter
+
+`janus_iteration24_panstarrs_calibrated_adapter.py` adds:
+
+1. deterministic quadrature inside each tile cone;
+2. inverse-multiplicity weighting for overlapping cones;
+3. an effective unique area per tile;
+4. a control-aware regression:
+
+```text
+log(count/effective_area)
+ = b_0 + A template + sum_j beta_j control_j + noise;
+```
+
+5. a radial residual profile;
+6. an execution ledger that states the scientific boundary explicitly.
+
+Accepted controls include extinction, seeing, depth, completeness, Gaia stellar density and mask fraction. The bundled adapter self-test uses **synthetic fixture counts only**. It validates software plumbing, not the sky.
+
+### B.3 Null-test manifest
+
+The package emits:
+
+```text
+24 same-centre rotated-template nulls
+64 random-centre nulls
+```
+
+The rotated nulls can reuse target-field queries. Random-centre nulls require fresh external catalogue requests with identical geometry and controls.
+
+### B.4 External catalogue overlap prefilter
+
+The target centre remains:
+
+```text
+RA  = 336.955960101 deg
+Dec = 36.855359047 deg
+l   = 93.431685534 deg
+b   = -17.657619977 deg
+```
+
+The key geometric result is unexpectedly useful:
+
+```text
+|b| = 17.657620 deg < 25 deg.
+```
+
+The target lies outside the official main UNIONS common footprint, which is defined for `Dec > +15 deg` and `|b| > 25 deg`. UNIONS therefore cannot be assumed to provide a native shear catalogue at the Dipole-Repeller centre. CFIS extension coverage and release-specific footprint masks still deserve an explicit external query.
+
+The DESI Legacy Surveys imaging products remain a promising morphology, depth and mask-control candidate, but the exact northern brick lookup must be performed against the appropriate release. DR10 focuses on southern additions; northern BASS and MzLS products are referenced through DR9.
+
+### B.5 Scientific boundary
+
+No live Pan-STARRS count profile was generated in this artifact runtime. No shear overlap is claimed. The package is ready for external execution without manufacturing a result from thin air.
+
+## Workstream C — exact-background path-trigravity reduction scaffold
+
+### C.1 What is now executable
+
+The new scaffold `janus_iteration24_trigravity_flrw_reduction_scaffold.py` consumes a background CSV contract:
+
+```text
+Nefold, a_plus, r1, r2, N_plus, N_0, N_minus, H
+```
+
+For each background row and wavenumber it computes the physical `beta_1` relative-shift coefficients:
+
+```text
+C_L = beta_L a_+^4 a_0^2 k^2 / (N_+ a_0 + N_0 a_+),
+C_R = beta_R a_0^4 a_-^2 k^2 / (N_0 a_- + N_- a_0).
+```
+
+It then assembles:
+
+```text
+Q_shift =
+[  C_L       -C_L          0   ]
+[ -C_L    C_L + C_R      -C_R  ]
+[   0        -C_R         C_R  ].
+```
+
+For positive edges, `Q_shift` has one diagonal scalar-shift zero mode and two positive relative-shift coefficients. The bundled background file is explicitly labelled as a software fixture.
+
+### C.2 Refusal rule
+
+The scaffold refuses `--claim-full-stability`. That is intentional. Iteration 24 does not yet contain:
+
+- the exact evolving path background export;
+- the three Einstein-Hilbert scalar blocks;
+- matter scalar perturbations;
+- the complete Lorentz algebraic sector;
+- the gauge-invariant variable map;
+- the full constraint Schur reduction;
+- `K_red`, `G_red`, or `c_s^2` eigenvalues.
+
+The interaction engine has crossed a useful bridge: it can now accept an exact branch when supplied. It has not reached the opposite bank of a complete FLRW scalar-stability proof.
+
+## Updated ranking after Iteration 24
+
+1. **Visible-frame fold-odd completion with a covariant luminal scalar-tensor parent and screening.** The `eta=1` relation now has a clean covariant origin. Local scalar screening remains the decisive gate.
+2. **Hybrid heavy-even / k-mouflage-odd paired scalar with cone-safe visible-frame embedding.** Still the strongest implementable reciprocal-force prototype.
+3. **`c_T=1` DHOST or luminal-Horndeski extension of the visible-frame parent.** Promoted as the main route for adding screening without reopening the tensor-cone wound.
+4. **Exact-background path trigravity with physical `beta_1` coefficient importer.** The interaction layer is executable; full FLRW scalar reduction remains open.
+5. **Khronometric or aether foliation parent.** Retained as a benchmark extension, but the latest pulsar constraints make the audit gate sharper.
+6. **Photon-only algebraic slip.** Rejected unless embedded in a universal physical-metric completion.
+
+## Iteration 25 queue
+
+### Workstream A — screened covariant visible-frame benchmark
+
+- choose one explicit luminal-Horndeski or `c_T=1` DHOST screening completion around the `F(pi)R` parent;
+- derive the local spherical solution and the Cassini-safe domain;
+- compute the Einstein-frame coupling, force matrix, lensing kernel and environmental optical response;
+- derive FLRW EFT functions, scalar kinetic and gradient conditions;
+- add binary-pulsar, neutron-star scalarisation and causal-horizon audit gates;
+- generate a counterterm ledger and explicit cutoff estimate for the chosen benchmark.
+
+### Workstream B — first live external catalogue pass
+
+- run the Pan-STARRS v2 runner on the 469-tile manifest;
+- retrieve MAST metadata and document the applied quality filters;
+- add SFD extinction, Gaia stellar density and Legacy Survey imaging controls;
+- execute rotated-template and random-centre nulls;
+- test CFIS extension, UNIONS release-specific and HSC field masks explicitly;
+- generate the first measured residual profile without interpreting it prematurely as lensing.
+
+### Workstream C — full path-trigravity scalar blocks
+
+- export the exact evolving branch into the new CSV contract;
+- derive and add all three Einstein-Hilbert scalar blocks;
+- retain the remaining Lorentz variables and matter perturbations;
+- construct gauge invariants and perform the full Schur reduction;
+- publish `K_red(N,k)`, `G_red(N,k)` and `c_s^2(N,k)` maps;
+- impose generalized Higuchi, tachyonic and gradient-stability conditions.
+
+## Generated artifacts
+
+See `JANUS_iteration24_artifact_index.md`, `JANUS_iteration24_charts.md`, and the packaged ZIP archive.
+
+## Source registry
+
+See `JANUS_iteration24_sources.json`. External sources are used as architectural and data-access references, not as substitutes for the explicit derivations in this iteration.

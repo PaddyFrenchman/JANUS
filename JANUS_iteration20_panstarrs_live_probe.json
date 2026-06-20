@@ -1,0 +1,35 @@
+{
+  "timestamp_utc": "2026-05-31T14:12:11.459542+00:00",
+  "official_endpoint_pattern": "/api/v0.1/panstarrs/{release}/{catalog}/count.json?ra=...&dec=...&radius=...",
+  "attempted_urls": [
+    {
+      "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json?ra=336.95596010078646&dec=36.85535904656037&radius=0.45",
+      "hostname": "catalogs.mast.stsci.edu",
+      "status": "failed",
+      "error_type": "gaierror",
+      "error_message": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json?ra=333.712618486&dec=28.660192047&radius=0.450000&nDetections.gte=2",
+      "hostname": "catalogs.mast.stsci.edu",
+      "status": "failed",
+      "error_type": "gaierror",
+      "error_message": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json?ra=329.338450792&dec=37.060192047&radius=0.450000&nDetections.gte=2",
+      "hostname": "catalogs.mast.stsci.edu",
+      "status": "failed",
+      "error_type": "gaierror",
+      "error_message": "[Errno -3] Temporary failure in name resolution"
+    },
+    {
+      "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack/count.json?ra=341.148703566&dec=44.760192047&radius=0.450000&nDetections.gte=2",
+      "hostname": "catalogs.mast.stsci.edu",
+      "status": "failed",
+      "error_type": "gaierror",
+      "error_message": "[Errno -3] Temporary failure in name resolution"
+    }
+  ],
+  "verdict": "Live Pan-STARRS count ingestion remains blocked in this artifact runtime by DNS resolution failure. No raw counts were fabricated."
+}
